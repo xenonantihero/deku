@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "ALIGHT MOTION 1 YEAR",
+    "price": 15000,
+    "description": "Akun Alight Motion Premium 1 Tahun. Bebas watermark, akses semua efek dan fitur premium.",
+    "category": "Video Editor",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "CANVA PRO 1 BULAN",
+    "price": 10000,
+    "description": "Akun Canva Pro 1 Bulan. Akses semua template, elemen, dan fitur premium.",
+    "category": "Design",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "CAPCUT PRO 7 DAY",
+    "price": 8000,
+    "description": "Akun CapCut Pro 7 Hari. Akses semua efek dan template premium.",
+    "category": "Video Editor",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "SPOTIFY PREMIUM",
+    "price": 12000,
+    "description": "Akun Spotify Premium Individual. Dengarkan musik tanpa iklan, download offline.",
+    "category": "Streaming",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "VIU LIFETIME",
+    "price": 25000,
+    "description": "Akun VIU Premium Lifetime. Tonton drama Korea dan Asia tanpa batas.",
+    "category": "Streaming",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]
